@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "PII Sniffer (Local)",
+  "version": "0.1.0",
+  "description": "Scans page/network responses for emails, NL postcodes, IBAN and BSN (masked).",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_title": "PII Sniffer",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["patterns.js", "content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}

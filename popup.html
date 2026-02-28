@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>PII Sniffer</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="top">
+    <div class="title">PII Sniffer</div>
+    <button id="refresh">Refresh</button>
+  </div>
+
+  <div id="status" class="status"></div>
+
+  <div class="grid">
+    <div class="card"><div class="label">Emails</div><div id="c_email" class="count">0</div></div>
+    <div class="card"><div class="label">Postcodes</div><div id="c_postcode" class="count">0</div></div>
+    <div class="card"><div class="label">IBAN</div><div id="c_iban" class="count">0</div></div>
+    <div class="card"><div class="label">BSN</div><div id="c_bsn" class="count">0</div></div>
+  </div>
+
+  <div id="lists"></div>
+
+  <div class="footer">
+    <button id="clear">Clear this page</button>
+    <button id="export">Export masked JSON</button>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
