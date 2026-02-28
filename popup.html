@@ -6,27 +6,38 @@
   <link rel="stylesheet" href="popup.css" />
 </head>
 <body>
-  <div class="top">
-    <div class="title">PII Sniffer</div>
-    <button id="refresh">Refresh</button>
-  </div>
+  <div class="mxbt-popup">
+    <div class="mxbt-header">
+      <div class="mxbt-title">PII Sniffer</div>
+      <button id="refresh" class="mxbt-btn">Refresh</button>
+    </div>
 
-  <div id="status" class="status"></div>
+    <div id="status" class="mxbt-sub"></div>
 
-  <div class="grid">
-    <div class="card"><div class="label">Emails</div><div id="c_email" class="count">0</div></div>
-    <div class="card"><div class="label">Postcodes</div><div id="c_postcode" class="count">0</div></div>
-    <div class="card"><div class="label">IBAN</div><div id="c_iban" class="count">0</div></div>
-    <div class="card"><div class="label">BSN</div><div id="c_bsn" class="count">0</div></div>
-  </div>
+    <div class="mxbt-card">
+      <div class="mxbt-card-title">Findings</div>
+      <div class="mxbt-card-content">
+        <div class="mxbt-grid">
+          <div class="mxbt-stat"><div class="label">Emails</div><div id="c_email" class="count">0</div></div>
+          <div class="mxbt-stat"><div class="label">Postcodes</div><div id="c_postcode" class="count">0</div></div>
+          <div class="mxbt-stat"><div class="label">IBAN</div><div id="c_iban" class="count">0</div></div>
+          <div class="mxbt-stat"><div class="label">BSN</div><div id="c_bsn" class="count">0</div></div>
+        </div>
+      </div>
+    </div>
 
-  <div id="lists"></div>
+    <div class="mxbt-card">
+      <div class="mxbt-card-title">Samples (masked)</div>
+      <div class="mxbt-card-content" id="lists"></div>
+    </div>
 
-  <div class="footer">
-    <button id="clear">Clear this page</button>
-    <button id="export">Export masked JSON</button>
+    <div class="mxbt-footer">
+      <button id="clear" class="mxbt-btn mxbt-danger">Clear this page</button>
+      <button id="export" class="mxbt-btn">Export masked JSON</button>
+    </div>
   </div>
 
   <script src="popup.js"></script>
 </body>
+
 </html>

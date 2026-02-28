@@ -13,9 +13,9 @@ function keyFromUrl(url) {
 }
 
 function renderList(title, items) {
-  if (!items?.length) return `<h3>${title}</h3><div style="opacity:.7">(none)</div>`;
+  if (!items?.length) return `<div class="mxbt-h3">${title}</div><div style="opacity:.7">(none)</div>`;
   const li = items.map(x => `<li>${escapeHtml(x)}</li>`).join("");
-  return `<h3>${title} (${items.length})</h3><ul>${li}</ul>`;
+  return `<div class="mxbt-h3">${title} (${items.length})</div><ul class="mxbt-ul">${li}</ul>`;
 }
 
 function escapeHtml(s) {
